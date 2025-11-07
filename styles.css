@@ -28,7 +28,7 @@
 }
 
 .menu_bar ul,
-.menu_social ul {
+.menu_social ul{
   display: flex;
   list-style: none;
 }
@@ -55,7 +55,7 @@
   gap: 25px;
 }
 
-.menu_social img {
+.menu_social img{
   transition: all 0.5s ease;
 }
 
@@ -104,3 +104,108 @@
   font-weight: 700;
   font-family: var(--font-ibm);
 }
+.worked_with p{
+  margin: auto;
+  margin-top: 93px;
+  max-width: 920px;
+  border-radius: 0 0 8px 8px;
+  display: flex;
+  align-items: center;
+  color: #9C9C9C;
+   
+} 
+.worked_with ul{
+  
+  width: 920px;
+  height: 60px;
+  left: 180px;
+  top: 595px;
+  margin: auto;
+  display: flex;
+  align-content: center;
+}
+.worked_with img{
+  width: 160px;
+  height: 60px;
+  left: 190px;
+  top: 0px;
+  border-radius: 0 0 6px 6px;
+  justify-content: space-between;
+  padding-right: 30px;
+}
+/*PIRMERA PARTE TERMINADA, CREO*/
+.case {
+  width: 897;
+  height: 1242px;
+  background: #fff;
+  align-items: center;
+}
+.case_studies h1{
+  color: #080808;
+  font-family: var(--font-ibm);
+  font-size: 34px;
+  font-weight: 700;
+
+}
+.case_studies p {
+  color: #9C9C9C;
+  font-family: var(--font-raleway);
+  font-size: 14px;
+
+}
+.fintech{
+  width: 892;
+  height: 300px;
+}
+.fintech h2,
+.edtech h2,
+.pharma h2{
+  color: #080808;
+  font-family: var(--font-raleway);
+  font-size: 24px;
+  font-weight: 700;
+
+}
+.fintech p,
+.edtech p,
+.pharma p{
+  color: #9C9C9C;
+  font-family: var(--font-ibm);
+  font-size: 14px;
+}
+
+
+
+
+.testi ,
+.testimonials_text 
+.card{
+  background-color: #080808;
+  
+
+}
+.testimonials_text h1{
+  color: #fff;
+  font-family: var(--font-raleway);
+  font-size: 34px;
+  font-weight: 800;
+}
+.card p{
+  color: #9C9C9C;
+  font-family: var(--font-ibm);
+  font-size: 14px;
+}
+
+
+.card h5{
+  color: #fff;
+  font-family: var(--font-raleway);
+  font-size: 18px;
+  font-weight: 800;
+
+}
+.recent ,
+.recent_text{
+  background: #fff;
+}
+
